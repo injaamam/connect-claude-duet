@@ -51,7 +51,7 @@ To test Claude Chat, ask Duet:
 
 | Problem                                     | Try this                                                                    |
 | ------------------------------------------- | --------------------------------------------------------------------------- |
-| Duet can't see your Claude Code session     | Check that Claude Code is still running, connected, and on the same account |
+| Duet can't see your Claude Code session     | Check that Claude Code is running, Remote Control is on, and the account is the same |
 | Remote Control won't connect in Claude Code | Run `/login` and sign in with your Claude account, not an API key           |
 | Duet can't see your chats                   | Check that **Search and reference chats** is on in Claude's settings        |
 
